@@ -39,6 +39,15 @@ Comprehensive Terraform and OpenTofu best practices skill for Claude Code. Get i
 
 This plugin is distributed via Claude Code marketplace using `.claude-plugin/marketplace.json`.
 
+### Cross-host install via agent-add
+
+Install to any supported AI host (Claude Code, Cursor, Windsurf, and [15+ more](https://github.com/pea3nut/agent-get)) with one command:
+
+```bash
+npx -y agent-add --skill https://github.com/antonbabenko/terraform-skill.git
+```
+
+> Requires [Node.js](https://nodejs.org/) 18+. `agent-add` auto-detects your AI host and copies the skill to the correct directory.
 ### Claude Code (Recommended)
 
 ```bash
